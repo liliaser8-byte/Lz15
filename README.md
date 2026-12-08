@@ -55,7 +55,6 @@ int main() {
     return 0; // Завершення роботи програми
 }
 ```
-```
 
 *Результат виконання*
 <img width="1447" height="713" alt="image" src="https://github.com/user-attachments/assets/9c6c5379-4bcc-4956-8c1b-c91819dbb9d6" />
